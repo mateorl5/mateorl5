@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Mateo
 
-<!--
-**mateorl5/mateorl5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Soy estudiante de **Licenciatura en Sistemas** en la **Universidad Nacional de La Plata (UNLP)**, Argentina 🇦🇷. Actualmente no estoy trabajando, pero me encuentro en constante aprendizaje y crecimiento en el mundo de la programación y el desarrollo.
+
+---
+
+## 📚 Sobre mí
+
+- 🎓 **Carrera:** Licenciatura en Sistemas – UNLP  
+- 🌍 **Ubicación:** Argentina  
+- 💬 **Idiomas:** Español nativo, Inglés nivel B2  
+- 🧑‍💻 **Trabajo actual:** Estudiante (sin trabajo actualmente)
+
+---
+
+## 💻 Tecnologías y lenguajes que manejé
+
+| Lenguaje / Tecnología | Nivel de manejo |
+|------------------------|------------------|
+| Pascal                | 🟡 Básico         |
+| JavaScript (JS)       | 🟡 Básico        |
+| Java                  | 🟡 Básico         |
+| HTML                  | 🟡 Básico       |
+| CSS                   | 🟡 Básico       |
+
+---
+
+
+
+## 📫 Cómo contactarme
+- 📧 **Gmail:** mateorllp@gmail.com  
+- 📸 **Instagram:** [@mateorodriguezl](https://instagram.com/mateorodriguezl)  
+- 💻 Podés escribirme por GitHub o dejarme comentarios en los repositorios.  
+
+# Github stats
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=mateorl5&theme=solarized-light&hide_border=true&border_radius=5.5&locale=es)](https://git.io/streak-stats)
