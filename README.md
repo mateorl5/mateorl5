@@ -16,14 +16,15 @@ Soy estudiante de **Licenciatura en Sistemas** en la **Universidad Nacional de L
 ---
 
 ## 💻 Tecnologías y lenguajes que manejé
-
 | Lenguaje / Tecnología | Nivel de manejo |
 |------------------------|------------------|
-| Pascal                | 🟡 Básico         |
-| JavaScript (JS)       | 🟡 Básico        |
-| Java                  | 🟡 Básico         |
-| HTML                  | 🟡 Básico       |
-| CSS                   | 🟡 Básico       |
+| Pascal                | 🟢 Hábil         |
+| JavaScript (JS)       | 🟠 Medio         |
+| Java                  | 🟢 Hábil         |
+| SQL                   | 🟠 Medio         |
+| HTML                  | 🟡 Principiante  |
+| CSS                   | 🟡 Principiante  |
+
 
 ---
 
