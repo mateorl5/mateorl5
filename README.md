@@ -11,7 +11,7 @@ Soy estudiante de **Licenciatura en Sistemas** en la **Universidad Nacional de L
 - 🎓 **Carrera:** Licenciatura en Sistemas – UNLP  
 - 🌍 **Ubicación:** Argentina  
 - 💬 **Idiomas:** Español nativo, Inglés nivel B2  
-- 🧑‍💻 **Trabajo actual:** Estudiante (sin trabajo actualmente)
+- 🧑‍💻 **Trabajo actual:** Departamento de Desarrollo del Ministerio de la  provincia de BSAS
 
 ---
 
